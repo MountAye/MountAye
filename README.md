@@ -8,7 +8,7 @@ AKA [@ShixingWang](https://github.com/ShixingWang)
   + a tech & science blog with i18n support and responsive design
   + using react.js and next.js on Cloudflare edge runtime
   + featuring server-side generation and markdown rendering
-- [**DOJO**](https://dojo.mountaye.com)
+- [**DOJO**](https://dojo.mountaye.com): a forum
   + a serverless next.js app featuring API routes, SQL data models, user authentication, and interactive discussions
   + integrating probability and information-theoretic methods into application scoring logic
 
