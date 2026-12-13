@@ -1,16 +1,21 @@
-## Hi there 👋
+# MountAye 阿掖山
 
-<!--
-**MountAye/MountAye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AKA [@ShixingWang](https://github.com/ShixingWang)
 
-Here are some ideas to get you started:
+## Full-Stack Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**BLOG**](https://blog.mountaye.com)
+  + a tech & science blog with i18n support and responsive design
+  + using react.js and next.js on Cloudflare edge runtime
+  + featuring server-side generation and markdown rendering
+- [**DOJO**](https://dojo.mountaye.com)
+  + a serverless next.js app featuring API routes, SQL data models, user authentication, and interactive discussions
+  + integrating probability and information-theoretic methods into application scoring logic
+
+## Selected Blog Posts
+
+- [An explanation to understand Bayesian formula as a view of the world](https://blog.mountaye.com/articles/bayesian-equation-and-view-of-world)
+- [A primer for Monte Carlo simulation, especially those based on Markov chain](https://blog.mountaye.com/articles/mc-mcmc-markov-chain-monte-carlo-gibbs-sampling)
+- [A series of introduction to (non-linear) dynamics](https://blog.mountaye.com/articles/dynamics-0-a-general-framework-for-physics)
+- Timeline suggestions for teaching yourself [calculus](https://blog.mountaye.com/articles/math-crash-course-calculus) and [linear algebra](https://blog.mountaye.com/articles/math-crash-course-linear-algebra), more than 10k views each
+- [What I have learned about molecular biology](https://blog.mountaye.com/articles/molecular-biology-gene-regulation)
